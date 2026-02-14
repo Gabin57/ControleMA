@@ -1,0 +1,12 @@
+{
+    "Livre1": {
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupéry",
+        "annee_publication": 1943
+    },
+    "Livre2": {
+        "titre": "1984",
+        "auteur": "George Orwell",
+        "annee_publication": 1949
+    }
+}
